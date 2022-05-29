@@ -6,4 +6,30 @@ Settings to configure are the period of tracking, among others.
 
 Users can create scheduled and non-scheduled incomes or expenses. Incomes and expenses must be created as bills, which are compiled inside the period of tracking determined by users.
 
-Scheduled bills are created with the purpose of been generated it in a determined date by users. These bills are generated with open status, when user reports the payment it will be updated with close status.
+Scheduled bills are created with the purpose of been generated it in a determined date by users. These bills are generated with open status, when user reports the payment it will be updated with close status. Non-scheduled bills can be created by users in any time by means of lists. Lists can be created by users before to do a purchase, these lists can be edited during the purchase with the price of each item and aditional items could be added. When the active list is updated user can close it and the list is migrated automatically as a bill.
+
+Users can access to the different reports generated with data of all bills related to the period of tracking.
+
+## Banckend stack
+* Java 11 (Modular project)
+* Spring Boot
+* MySQL 8.0
+* Flyway (Database migration)
+* Jdbc (Database access and query)
+* Spring Batch
+* WebClient
+* Swagger
+* Docker and Docker Compose
+
+> ### Testing
+* Junit 5
+* Jacoco
+* Mockito
+
+## Frontend stack
+* HTML 5
+* CSS
+* JavaScript
+* Vue.js
+
+> ### Testing
