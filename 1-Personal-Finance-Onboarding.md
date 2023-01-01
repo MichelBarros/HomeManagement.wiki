@@ -2,7 +2,7 @@ The purpose of personal finance project is building a solid and scalable platfor
 
 The application allows users to create profiles in order to control and track incomes and expenses. After users sign up and create a profile, they can configure settings, add other members and begin to register data.
 
-Settings to configure are the period of tracking, among others.
+Settings to configure are the period of tracking, automatic bills creation with automatic payment or not, own categories and subcategories, among others.
 
 Users can create scheduled and non-scheduled incomes or expenses. Incomes and expenses must be created as bills, which are compiled inside the period of tracking determined by users.
 
