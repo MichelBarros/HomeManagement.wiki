@@ -2,4 +2,6 @@ Database is built in MySQL 8.0 version. This is based on the considered business
 
 The database has a relational model, inside that are considered basic and advanced characteristics of business. With this model can be managed an control the available budget.
 
+Planet sacale service could be a option to implement in order to pass to a production environment (https://planetscale.com/, https://www.youtube.com/watch?v=XEY-7tKkPik). In case to use this service in a future implementation is necessary to redesign the ER model due to it not support foreing keys un database creation.
+
 # ER Model
