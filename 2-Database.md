@@ -6,3 +6,4 @@ Planet sacale service could be an option to implement in order to pass to a prod
 
 # ER Model
 
+![PersonalFinanceDDBB](https://user-images.githubusercontent.com/63382904/211174253-2c1c54eb-f231-4f13-ba24-9f12f80a3a0f.png)
