@@ -5,4 +5,5 @@ The database has a relational model, inside that are considered basic and advanc
 Planet sacale service could be an option to implement in order to pass to a production environment (https://planetscale.com/, https://www.youtube.com/watch?v=XEY-7tKkPik). In case to use this service in a future implementation is necessary to redesign the ER model due to it not support foreing keys un database creation.
 
 # ER Model
-![PersonalFinanceDDBB](https://user-images.githubusercontent.com/63382904/211120256-a5e66ca0-0f0a-4777-9c22-dd43351237bc.svg)
+
+![PersonalFinanceDDBB](https://user-images.githubusercontent.com/63382904/211120383-52413099-4f1f-438c-8c69-9980f0d1d616.png)
