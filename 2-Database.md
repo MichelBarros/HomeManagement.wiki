@@ -9,4 +9,4 @@ NOTE: Planet sacale service could be an option to implement in order to pass to 
 # ER Model
 
 
-![PersonalFinanceDDBB](https://user-images.githubusercontent.com/63382904/211425384-a5e91a81-a786-46e3-97b3-f641e81c00cd.png)
+
