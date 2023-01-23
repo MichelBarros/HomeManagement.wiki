@@ -10,3 +10,4 @@ NOTE: Planet sacale service could be an option to implement in order to pass to 
 
 
 
+![PersonalFinanceDDBB](https://user-images.githubusercontent.com/63382904/213957213-7dffb397-6bf7-42bd-9b0c-ebaf4ecce6cf.png)
