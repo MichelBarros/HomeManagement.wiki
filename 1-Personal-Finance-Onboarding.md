@@ -37,3 +37,8 @@ Users can access to the different reports generated with data of all bills relat
 * Vue.js
 
 > ### Testing
+
+## Mobile stack
+* JavaFX
+
+> ### Testing
