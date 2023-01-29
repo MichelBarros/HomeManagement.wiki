@@ -14,6 +14,8 @@ In case of a non-registered purchase user can create a list with all items and p
 
 Users can access to the different reports generated with data of all bills related to the period of tracking.
 
+# Stack
+
 ## Banckend stack
 * Java 11 (Modular project)
 * Spring Boot
