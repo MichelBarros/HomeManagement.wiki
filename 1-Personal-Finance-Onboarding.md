@@ -7,7 +7,7 @@ Settings to configure are the period of tracking, automatic bills creation with 
 
 Users can create scheduled and non-scheduled incomes or expenses. Incomes and expenses must be created as bills, which are compiled inside the period of tracking determined by users.
 
-Scheduled bills are created with the purpose of been generated in a determined date by users. These bills are generated with open status, when user reports the payment it will be updated with close status. Non-scheduled bills can be created by users in any time by means of lists. Lists can be created by users before to do a purchase, these lists can be edited during the purchase with the price of each item and aditional items could be added. When the active list is updated user can close it and the list automatically is changed as a bill.
+Scheduled bills are created with the purpose of been generated in a determined date by users. These bills are generated with open status, when user reports the payment it will be updated with close status. Non-scheduled bills can be created by users in any time by means of lists. Lists can be created by users before or during to do a purchase, these lists can be edited during the purchase with the price of each item and aditional items could be added. When the active list is updated user can close it and the list automatically is changed as a bill.
 
 Bills could be of different types, incomes can be clasified as salary or aditional incomes and expeses as payments.
 
