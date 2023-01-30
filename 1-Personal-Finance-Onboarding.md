@@ -17,9 +17,23 @@ Users can access to the different reports generated with data of all bills relat
 # Requirements
 
 ## Non Functional
+* Mobile application
+* Web application (optional)
+* Expose a REST API
+* Persist data in a database
 
 ## Functional
+* User sign up
+* User invitations by E-mail
+* Group profile creation
+* Incomes and expenses registration
+* Request of historical information
+* Graphical representation of expenses and incomes by type
 
+## Key components
+* Mobile application
+* Web application (optional)
+* Authentication system
 
 # Stack
 
