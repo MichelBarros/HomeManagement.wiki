@@ -1,3 +1,4 @@
+# System description
 The purpose of personal finance project is building a solid and scalable platform to manage and control incomes and expenses.
 
 The application allows users to create profiles in order to control and track incomes and expenses. After users sign up and create a profile, they can configure settings, add other members and begin to register data.
