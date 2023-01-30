@@ -64,6 +64,7 @@ Users can access to the different reports generated with data of all bills relat
 
 ## Mobile stack
 * JavaFX Mobile
+* Web client
 
 > ### Testing
 
