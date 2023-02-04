@@ -71,3 +71,4 @@ Users can access to the different reports generated with data of all bills relat
 
 # Documentation
 * Architecture documentation template arc42 https://arc42.org/overview
+* API Rest design example https://eaminds.com/2018/03/09/disenando-productos-de-apis/
