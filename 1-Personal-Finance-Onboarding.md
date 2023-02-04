@@ -45,6 +45,7 @@ Users can access to the different reports generated with data of all bills relat
 * Flyway (Database migration)
 * Jdbc (Database access and query)
 * Spring Batch
+* Spring Security with OAuth
 * WebClient
 * Swagger
 * Docker and Docker Compose
