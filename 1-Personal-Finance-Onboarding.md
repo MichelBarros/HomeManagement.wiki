@@ -69,5 +69,5 @@ Users can access to the different reports generated with data of all bills relat
 
 > ### Testing
 
-# Documentation template
-* arc42 https://arc42.org/overview
+# Documentation
+* Architecture documentation template arc42 https://arc42.org/overview
